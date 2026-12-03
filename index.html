@@ -3,64 +3,827 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <link rel="icon" href="JarOnPar.png" />
-        <title>Jar</title>
-        <link rel="stylesheet" href="style.css" />
+        <meta
+            name="description"
+            content="Park Jones is a Computer Information Technology student and developer building software, database-backed web apps, and reproducible Linux systems."
+        />
+        <meta name="theme-color" content="#1a1a1a" />
+        <meta property="og:title" content="Park Jones | Developer" />
+        <meta
+            property="og:description"
+            content="Portfolio of Park Jones: software, systems, and selected projects."
+        />
+        <meta property="og:type" content="website" />
+        <title>Park Jones | Developer</title>
+        <link rel="icon" href="assets/img/favicon.png" />
+        <link
+            rel="preload"
+            href="assets/fonts/Monocraft-Regular.woff2"
+            as="font"
+            type="font/woff2"
+            crossorigin
+        />
+        <link rel="stylesheet" href="assets/css/style.css" />
+        <script src="assets/js/main.js" defer></script>
     </head>
     <body>
-        <canvas id="particles"></canvas>
+        <canvas id="particles" aria-hidden="true"></canvas>
+        <a class="skip-link" href="#main">Skip to content</a>
 
-        <h1>Jar</h1>
-        <p class="subtitle">just a learner</p>
+        <header class="site-header">
+            <a class="brand" href="#top" aria-label="Park Jones, back to top">
+                <span class="brand-prompt">~/</span>park-jones
+            </a>
+            <button
+                class="nav-toggle"
+                type="button"
+                aria-expanded="false"
+                aria-controls="site-nav"
+            >
+                menu
+            </button>
+            <nav class="site-nav" id="site-nav" aria-label="Primary">
+                <a href="#about">about</a>
+                <a href="#skills">skills</a>
+                <a href="#projects">projects</a>
+                <a href="#credentials">credentials</a>
+                <a href="#contact">contact</a>
+                <a
+                    class="nav-resume"
+                    href="assets/resume/park-jones.pdf"
+                    target="_blank"
+                    rel="noopener"
+                    >resume</a
+                >
+            </nav>
+        </header>
 
-        <div class="bio">
-            <h4>Hi, I'm Jar!</h4>
-            <p>Here are some quick facts about me!</p>
-            <p>
-                I'm obsessed with figuring out how things work. Leading to me
-                working on: [CIT, systems, tech etc]
-            </p>
-            <p>
-                And there are other things like: picture taking; of nature and
-                all those nice things, and I partake in drawing and other fine
-                arts like writing.
-            </p>
-            <p>
-                I also love naming things after jars, pots, ceramics, threads,
-                and looms. Ask me about potatoes or rocks.
-            </p>
-            <p>Lastly, If i had to choose, Silence has a beauty in it. ♡</p>
-            <p>
-                If you are wanting to learn more skill wise in tech go [<a
-                    class="bio-link"
-                    href="https://github.com/y-jar"
-                    >here</a
-                >]
-            </p>
-        </div>
+        <main id="main">
+            <section class="hero" id="top" aria-labelledby="hero-title">
+                <div class="terminal hero-terminal">
+                    <div class="terminal-bar" aria-hidden="true">
+                        <span class="terminal-dots"><i></i><i></i><i></i></span>
+                        <span class="terminal-title">park@portfolio:~</span>
+                    </div>
+                    <div class="terminal-body hero-body">
+                        <div class="hero-copy">
+                            <p class="prompt" aria-hidden="true">
+                                <span class="prompt-user">park@portfolio</span
+                                ><span class="prompt-path">:~$</span> whoami
+                            </p>
+                            <h1 id="hero-title">Park Jones</h1>
+                            <p class="role">Developer</p>
+                            <p class="hero-lede">
+                                Computer Information Technology student building
+                                efficient software, database-backed web
+                                applications, and reproducible Linux systems.
+                            </p>
+                            <div class="hero-actions">
+                                <a class="button button-primary" href="#projects"
+                                    >view projects</a
+                                >
+                                <a
+                                    class="button"
+                                    href="assets/resume/park-jones.pdf"
+                                    target="_blank"
+                                    rel="noopener"
+                                    >download resume</a
+                                >
+                            </div>
+                            <ul class="hero-meta" aria-label="Quick facts">
+                                <li>Cynthiana, Kentucky</li>
+                                <li>
+                                    <a href="mailto:parkjones.msg@gmail.com"
+                                        >parkjones.msg@gmail.com</a
+                                    >
+                                </li>
+                            </ul>
+                            <ul class="social-links" aria-label="Social links">
+                                <li>
+                                    <a
+                                        href="https://github.com/y-jar"
+                                        target="_blank"
+                                        rel="noopener"
+                                        >GitHub</a
+                                    >
+                                </li>
+                                <li>
+                                    <a
+                                        href="https://linkedin.com/in/park-jar"
+                                        target="_blank"
+                                        rel="noopener"
+                                        >LinkedIn</a
+                                    >
+                                </li>
+                            </ul>
+                        </div>
+                        <figure class="portrait">
+                            <img
+                                class="portrait-img"
+                                src="assets/img/profile.jpg"
+                                alt="Portrait of Park Jones"
+                                width="100"
+                                height="100"
+                                loading="eager"
+                            />
+                            <figcaption>
+                                <span class="status-dot" aria-hidden="true"></span>
+                                studying CIT, building tools, daily driving
+                                NixOS
+                            </figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </section>
 
-        <!--grid-->
-        <div class="grid">
-            <!--pages-->
-            <a class="card" href="https://y-jar.github.io/wall-jar/">
-                <div class="card-name">wall-jar</div>
-                <div class="card-desc">Desktop and phone wallpapers</div>
-            </a>
-            <a class="card" href="https://y-jar.github.io/nix-config/">
-                <div class="card-name">nix-config</div>
-                <div class="card-desc">My NixOS configuration</div>
-            </a>
-            <!--non pages-->
-            <a class="card" href="https://y-jar.github.io/icon-jar/">
-                <div class="card-name">icon-jar</div>
-                <div class="card-desc">Personal icon and pfp collection</div>
-            </a>
-            <a class="card" href="https://github.com/y-jar/rustjar">
-                <div class="card-name">rustjar</div>
-                <div class="card-desc">Rust learning playground with notes</div>
-            </a>
-        </div>
-        <footer>jar</footer>
-        <script src="script.js"></script>
+            <section
+                class="section"
+                id="about"
+                aria-labelledby="about-title"
+            >
+                <div class="section-head">
+                    <span class="section-kicker" aria-hidden="true">01</span>
+                    <h2 id="about-title">about</h2>
+                </div>
+                <div class="terminal">
+                    <div class="terminal-bar" aria-hidden="true">
+                        <span class="terminal-dots"><i></i><i></i><i></i></span>
+                        <span class="terminal-title">cat about.txt</span>
+                    </div>
+                    <div class="terminal-body prose">
+                        <p>
+                            I am a student pursuing a degree in Computer
+                            Information Technologies, with a strong focus on
+                            building efficient software, database
+                            administration, and systems configuration. My
+                            technical foundation spans full-stack web
+                            applications, desktop software architecture, and
+                            modern Linux system environments.
+                        </p>
+                        <p>
+                            I am passionate about scalable engineering and
+                            systems design. I enjoy turning complex requirements
+                            into clean, practical code and functional solutions.
+                        </p>
+                        <p>
+                            Outside of tech, I take pictures of nature, draw,
+                            and write. I also love naming things after jars,
+                            pots, ceramics, threads, and looms. Ask me about
+                            potatoes or rocks. If I had to choose, silence has a
+                            beauty in it.
+                        </p>
+                        <p class="prose-now">
+                            <span class="prompt" aria-hidden="true"
+                                ><span class="prompt-user">park@portfolio</span
+                                ><span class="prompt-path">:~$</span>
+                                currently</span
+                            >
+                            Studying CIT at Maysville Community and Technical
+                            College, building Tuneshon and Nueon, and refining
+                            my NixOS configuration.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section
+                class="section"
+                id="skills"
+                aria-labelledby="skills-title"
+            >
+                <div class="section-head">
+                    <span class="section-kicker" aria-hidden="true">02</span>
+                    <h2 id="skills-title">skills</h2>
+                </div>
+                <div class="skill-grid">
+                    <article class="terminal skill-card">
+                        <div class="terminal-bar" aria-hidden="true">
+                            <span class="terminal-dots"
+                                ><i></i><i></i><i></i></span
+                            >
+                            <span class="terminal-title">programming</span>
+                        </div>
+                        <div class="terminal-body">
+                            <h3 class="visually-hidden">Programming</h3>
+                            <ul class="chip-list">
+                                <li>Python</li>
+                                <li>Rust</li>
+                                <li>Lua</li>
+                                <li>Nix</li>
+                                <li>JavaScript</li>
+                                <li>Shell scripting</li>
+                            </ul>
+                        </div>
+                    </article>
+                    <article class="terminal skill-card">
+                        <div class="terminal-bar" aria-hidden="true">
+                            <span class="terminal-dots"
+                                ><i></i><i></i><i></i></span
+                            >
+                            <span class="terminal-title">systems</span>
+                        </div>
+                        <div class="terminal-body">
+                            <h3 class="visually-hidden">Systems</h3>
+                            <ul class="chip-list">
+                                <li>NixOS</li>
+                                <li>Arch</li>
+                                <li>Fedora</li>
+                                <li>Ubuntu</li>
+                                <li>CachyOS</li>
+                                <li>Windows 10/11</li>
+                                <li>Virtual machines</li>
+                                <li>System administration</li>
+                                <li>Users and permissions</li>
+                            </ul>
+                        </div>
+                    </article>
+                    <article class="terminal skill-card">
+                        <div class="terminal-bar" aria-hidden="true">
+                            <span class="terminal-dots"
+                                ><i></i><i></i><i></i></span
+                            >
+                            <span class="terminal-title">networking</span>
+                        </div>
+                        <div class="terminal-body">
+                            <h3 class="visually-hidden">Networking</h3>
+                            <ul class="chip-list">
+                                <li>Network routing</li>
+                                <li>Home lab networking</li>
+                                <li>Troubleshooting</li>
+                            </ul>
+                        </div>
+                    </article>
+                    <article class="terminal skill-card">
+                        <div class="terminal-bar" aria-hidden="true">
+                            <span class="terminal-dots"
+                                ><i></i><i></i><i></i></span
+                            >
+                            <span class="terminal-title">tools</span>
+                        </div>
+                        <div class="terminal-body">
+                            <h3 class="visually-hidden">Tools and other</h3>
+                            <ul class="chip-list">
+                                <li>Git</li>
+                                <li>GitHub</li>
+                                <li>Neovim</li>
+                                <li>Software documentation</li>
+                                <li>Hardware installation</li>
+                                <li>Office applications</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section
+                class="section"
+                id="projects"
+                aria-labelledby="projects-title"
+            >
+                <div class="section-head">
+                    <span class="section-kicker" aria-hidden="true">03</span>
+                    <h2 id="projects-title">projects</h2>
+                </div>
+
+                <div class="project-group" aria-labelledby="main-projects">
+                    <h3 class="group-title" id="main-projects">main</h3>
+                    <div class="project-grid">
+                        <article class="terminal project-card">
+                            <div class="project-top">
+                                <span class="project-tag">systems</span>
+                                <a
+                                    class="project-link"
+                                    href="https://github.com/y-jar/tuneshon"
+                                    target="_blank"
+                                    rel="noopener"
+                                    >repo</a
+                                >
+                            </div>
+                            <h4>Tuneshon</h4>
+                            <p>
+                                A lightweight system update utility for NixOS
+                                with a Rust graphical interface for everyday use
+                                and a headless command-line interface for
+                                scripting and automation.
+                            </p>
+                            <ul class="tech-list" aria-label="Technologies">
+                                <li>Rust</li>
+                                <li>NixOS</li>
+                                <li>GUI</li>
+                                <li>CLI</li>
+                            </ul>
+                        </article>
+
+                        <article class="terminal project-card">
+                            <div class="project-top">
+                                <span class="project-tag">application</span>
+                                <a
+                                    class="project-link"
+                                    href="https://github.com/y-jar/nueon"
+                                    target="_blank"
+                                    rel="noopener"
+                                    >repo</a
+                                >
+                            </div>
+                            <h4>Nueon</h4>
+                            <p>
+                                An application for constructed language
+                                development and linguistics organization,
+                                handling the full workspace design from data
+                                modeling to user experience.
+                            </p>
+                            <ul class="tech-list" aria-label="Technologies">
+                                <li>Application design</li>
+                                <li>Data modeling</li>
+                                <li>UX</li>
+                            </ul>
+                        </article>
+
+                        <article class="terminal project-card">
+                            <div class="project-top">
+                                <span class="project-tag">infrastructure</span>
+                                <a
+                                    class="project-link"
+                                    href="https://github.com/y-jar/nix-config"
+                                    target="_blank"
+                                    rel="noopener"
+                                    >repo</a
+                                >
+                            </div>
+                            <h4>Nix Configuration</h4>
+                            <p>
+                                A personal, version-controlled NixOS
+                                configuration that defines the entire system
+                                state as code, so the setup can be rebuilt
+                                identically on new hardware.
+                            </p>
+                            <ul class="tech-list" aria-label="Technologies">
+                                <li>Nix</li>
+                                <li>NixOS</li>
+                                <li>Infrastructure as code</li>
+                            </ul>
+                        </article>
+
+                        <article class="terminal project-card">
+                            <div class="project-top">
+                                <span class="project-tag">desktop</span>
+                                <a
+                                    class="project-link"
+                                    href="https://github.com/y-jar/shelljar"
+                                    target="_blank"
+                                    rel="noopener"
+                                    >repo</a
+                                >
+                            </div>
+                            <h4>Shelljar</h4>
+                            <p>
+                                A custom desktop shell built with Quickshell,
+                                featuring an island-style status bar, an
+                                application launcher, and an integrated control
+                                center.
+                            </p>
+                            <ul class="tech-list" aria-label="Technologies">
+                                <li>Quickshell</li>
+                                <li>QML</li>
+                                <li>Linux desktop</li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="project-group" aria-labelledby="side-projects">
+                    <h3 class="group-title" id="side-projects">side</h3>
+                    <div class="project-grid">
+                        <article class="terminal project-card">
+                            <div class="project-top">
+                                <span class="project-tag">web</span>
+                                <a
+                                    class="project-link"
+                                    href="https://y-jar.github.io/wall-jar/"
+                                    target="_blank"
+                                    rel="noopener"
+                                    >site</a
+                                >
+                            </div>
+                            <h4>Wall-jar</h4>
+                            <p>
+                                A wallpaper and icon repository paired with a
+                                simple website for browsing and downloading
+                                assets.
+                            </p>
+                            <ul class="tech-list" aria-label="Technologies">
+                                <li>HTML</li>
+                                <li>Automation</li>
+                                <li>File management</li>
+                            </ul>
+                        </article>
+
+                        <article class="terminal project-card">
+                            <div class="project-top">
+                                <span class="project-tag">web</span>
+                                <a
+                                    class="project-link"
+                                    href="https://y-jar.github.io/icon-jar/"
+                                    target="_blank"
+                                    rel="noopener"
+                                    >site</a
+                                >
+                            </div>
+                            <h4>Icon-jar</h4>
+                            <p>
+                                A personal icon and profile-picture collection,
+                                packaged for easy browsing and download.
+                            </p>
+                            <ul class="tech-list" aria-label="Technologies">
+                                <li>HTML</li>
+                                <li>Asset curation</li>
+                            </ul>
+                        </article>
+
+                        <article class="terminal project-card">
+                            <div class="project-top">
+                                <span class="project-tag">learning</span>
+                                <a
+                                    class="project-link"
+                                    href="https://github.com/y-jar/rustjar"
+                                    target="_blank"
+                                    rel="noopener"
+                                    >repo</a
+                                >
+                            </div>
+                            <h4>Rustjar</h4>
+                            <p>
+                                A Rust learning playground with notes and small
+                                experiments used to practice systems
+                                programming.
+                            </p>
+                            <ul class="tech-list" aria-label="Technologies">
+                                <li>Rust</li>
+                                <li>Notes</li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="project-group" aria-labelledby="school-projects">
+                    <h3 class="group-title" id="school-projects">school</h3>
+                    <div class="project-grid">
+                        <article class="terminal project-card">
+                            <div class="project-top">
+                                <span class="project-tag">CIT 244</span>
+                                <a
+                                    class="project-link"
+                                    href="https://y-jar.github.io/school-cit-projects/pages/cit-244-python-ii.html"
+                                    target="_blank"
+                                    rel="noopener"
+                                    >archive</a
+                                >
+                            </div>
+                            <h4>Tier List App</h4>
+                            <p>
+                                A desktop tier-list builder with a drag-and-drop
+                                grid, media search, and export to HTML, PDF, or
+                                PNG. Media search uses keyless public APIs.
+                            </p>
+                            <ul class="tech-list" aria-label="Technologies">
+                                <li>Python</li>
+                                <li>PySide6</li>
+                                <li>pytest</li>
+                            </ul>
+                        </article>
+
+                        <article class="terminal project-card">
+                            <div class="project-top">
+                                <span class="project-tag">CIT 253</span>
+                                <a
+                                    class="project-link"
+                                    href="https://y-jar.github.io/school-cit-projects/pages/jar-of-books.html"
+                                    target="_blank"
+                                    rel="noopener"
+                                    >archive</a
+                                >
+                            </div>
+                            <h4>Jar of Books</h4>
+                            <p>
+                                A data-driven book storefront where users can
+                                browse a catalog, manage an account, add books
+                                to a cart, and place orders.
+                            </p>
+                            <ul class="tech-list" aria-label="Technologies">
+                                <li>PHP</li>
+                                <li>MySQL</li>
+                                <li>HTML/CSS</li>
+                                <li>JavaScript</li>
+                            </ul>
+                        </article>
+
+                        <article class="terminal project-card">
+                            <div class="project-top">
+                                <span class="project-tag">CIT 243</span>
+                                <a
+                                    class="project-link"
+                                    href="https://y-jar.github.io/school-cit-projects/pages/mediavault.html"
+                                    target="_blank"
+                                    rel="noopener"
+                                    >archive</a
+                                >
+                            </div>
+                            <h4>MediaVault</h4>
+                            <p>
+                                An Avalonia desktop app for cataloging a personal
+                                media library with conditions, release dates,
+                                and sortable entries, plus a recorded demo.
+                            </p>
+                            <ul class="tech-list" aria-label="Technologies">
+                                <li>C#</li>
+                                <li>Avalonia</li>
+                                <li>.NET</li>
+                            </ul>
+                        </article>
+
+                        <article class="terminal project-card">
+                            <div class="project-top">
+                                <span class="project-tag">CIT 291</span>
+                                <a
+                                    class="project-link"
+                                    href="https://y-jar.github.io/school-cit-projects/pages/cit-291-capstone.html"
+                                    target="_blank"
+                                    rel="noopener"
+                                    >archive</a
+                                >
+                            </div>
+                            <h4>Internal App Capstone</h4>
+                            <p>
+                                A capstone planning the development, testing, and
+                                deployment of an internal business application,
+                                including a full schedule, dependencies, and
+                                critical path analysis.
+                            </p>
+                            <ul class="tech-list" aria-label="Technologies">
+                                <li>ProjectLibre</li>
+                                <li>Systems analysis</li>
+                                <li>Project planning</li>
+                            </ul>
+                        </article>
+                    </div>
+                    <p class="archive-more">
+                        <a
+                            href="https://y-jar.github.io/school-cit-projects/"
+                            target="_blank"
+                            rel="noopener"
+                            >browse all school work</a
+                        >
+                    </p>
+                </div>
+            </section>
+
+            <section
+                class="section"
+                id="credentials"
+                aria-labelledby="credentials-title"
+            >
+                <div class="section-head">
+                    <span class="section-kicker" aria-hidden="true">04</span>
+                    <h2 id="credentials-title">credentials</h2>
+                </div>
+                <div class="credentials-grid">
+                    <div class="credential-column">
+                        <h3 class="group-title">certifications</h3>
+                        <ul class="timeline">
+                            <li>
+                                <span class="timeline-date">Nov 2024</span>
+                                <span class="timeline-title"
+                                    >TestOut PC Pro</span
+                                >
+                            </li>
+                            <li>
+                                <span class="timeline-date">Apr 2025</span>
+                                <span class="timeline-title"
+                                    >TestOut Networking Competency</span
+                                >
+                            </li>
+                            <li>
+                                <span class="timeline-date">Mar 2024</span>
+                                <span class="timeline-title"
+                                    >TestOut Office Pro</span
+                                >
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="credential-column">
+                        <h3 class="group-title">education</h3>
+                        <ul class="timeline">
+                            <li>
+                                <span class="timeline-date"
+                                    >In progress, expected 2027</span
+                                >
+                                <span class="timeline-title"
+                                    >A.A.S. Computer Information Technology,
+                                    Programming Track</span
+                                >
+                                <span class="timeline-sub"
+                                    >Maysville Community and Technical
+                                    College</span
+                                >
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="credential-column">
+                        <h3 class="group-title">work</h3>
+                        <ul class="timeline">
+                            <li>
+                                <span class="timeline-date">2024 to present</span>
+                                <span class="timeline-title"
+                                    >HBA-AC, Walmart, Cynthiana, KY</span
+                                >
+                                <ul class="timeline-list">
+                                    <li>
+                                        Manage inventory and storage lifecycles
+                                        for assigned product categories.
+                                    </li>
+                                    <li>
+                                        Keep stock accurate through efficient
+                                        stocking and shelf organization under
+                                        time constraints.
+                                    </li>
+                                    <li>
+                                        Resolve customer questions and issues
+                                        directly on the sales floor.
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section
+                class="section"
+                id="interests"
+                aria-labelledby="interests-title"
+            >
+                <div class="section-head">
+                    <span class="section-kicker" aria-hidden="true">05</span>
+                    <h2 id="interests-title">interests</h2>
+                </div>
+                <div class="interest-grid">
+                    <article class="terminal">
+                        <div class="terminal-bar" aria-hidden="true">
+                            <span class="terminal-dots"
+                                ><i></i><i></i><i></i></span
+                            >
+                            <span class="terminal-title">professional</span>
+                        </div>
+                        <div class="terminal-body">
+                            <ul class="interest-list">
+                                <li>
+                                    <strong>Linux systems architecture</strong>
+                                    <span
+                                        >Declarative configuration,
+                                        reproducible environments, and systems
+                                        administration with NixOS and
+                                        Fedora.</span
+                                    >
+                                </li>
+                                <li>
+                                    <strong
+                                        >Software engineering and tooling</strong
+                                    >
+                                    <span
+                                        >Practical desktop and command-line
+                                        utilities in Nix, Rust, and
+                                        Python.</span
+                                    >
+                                </li>
+                                <li>
+                                    <strong>Full-stack web development</strong>
+                                    <span
+                                        >Structured web applications, database
+                                        backends, and user interfaces.</span
+                                    >
+                                </li>
+                                <li>
+                                    <strong
+                                        >Cybersecurity and threat
+                                        intelligence</strong
+                                    >
+                                    <span
+                                        >Industry security practices and
+                                        information security trends.</span
+                                    >
+                                </li>
+                            </ul>
+                        </div>
+                    </article>
+                    <article class="terminal">
+                        <div class="terminal-bar" aria-hidden="true">
+                            <span class="terminal-dots"
+                                ><i></i><i></i><i></i></span
+                            >
+                            <span class="terminal-title">personal</span>
+                        </div>
+                        <div class="terminal-body">
+                            <ul class="interest-list">
+                                <li>
+                                    <strong>Photography</strong>
+                                    <span
+                                        >Taking pictures of nature and quiet
+                                        places.</span
+                                    >
+                                </li>
+                                <li>
+                                    <strong>Drawing and fine arts</strong>
+                                    <span
+                                        >Sketching and visual work alongside
+                                        writing.</span
+                                    >
+                                </li>
+                                <li>
+                                    <strong>Naming things</strong>
+                                    <span
+                                        >Jars, pots, ceramics, threads, and
+                                        looms.</span
+                                    >
+                                </li>
+                                <li>
+                                    <strong>Small curiosities</strong>
+                                    <span
+                                        >Potatoes, rocks, and the beauty of
+                                        silence.</span
+                                    >
+                                </li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section
+                class="section contact-section"
+                id="contact"
+                aria-labelledby="contact-title"
+            >
+                <div class="section-head">
+                    <span class="section-kicker" aria-hidden="true">06</span>
+                    <h2 id="contact-title">contact</h2>
+                </div>
+                <div class="terminal contact-terminal">
+                    <div class="terminal-bar" aria-hidden="true">
+                        <span class="terminal-dots"><i></i><i></i><i></i></span>
+                        <span class="terminal-title">contact --open</span>
+                    </div>
+                    <div class="terminal-body contact-body">
+                        <p class="contact-lede">
+                            Want to talk about a project, an opportunity, or
+                            just compare notes on Linux and tools?
+                        </p>
+                        <a
+                            class="contact-email"
+                            href="mailto:parkjones.msg@gmail.com"
+                            >parkjones.msg@gmail.com</a
+                        >
+                        <div class="contact-actions">
+                            <button
+                                class="button copy-email"
+                                type="button"
+                                data-email="parkjones.msg@gmail.com"
+                            >
+                                copy email
+                            </button>
+                            <a
+                                class="button"
+                                href="assets/resume/park-jones.pdf"
+                                target="_blank"
+                                rel="noopener"
+                                >resume</a
+                            >
+                        </div>
+                        <ul class="social-links" aria-label="Social links">
+                            <li>
+                                <a
+                                    href="https://github.com/y-jar"
+                                    target="_blank"
+                                    rel="noopener"
+                                    >GitHub</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="https://linkedin.com/in/park-jar"
+                                    target="_blank"
+                                    rel="noopener"
+                                    >LinkedIn</a
+                                >
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <p>Park Jones <span aria-hidden="true">/</span> built with care.</p>
+            <p class="footer-meta">HTML, CSS, and a little JavaScript.</p>
+        </footer>
     </body>
 </html>
